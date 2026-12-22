@@ -1,6 +1,6 @@
-# Hi, I'm Abdirahman 👋
+# Hi, I'm Abdifatah 👋
 
-I'm a software developer and third-year Computer Science student at Voronezh State University. I build web applications with Python, Django and JavaScript.
+I'm a software developer. I build web applications with Python, Django and JavaScript.
 
 ## Featured project
 
