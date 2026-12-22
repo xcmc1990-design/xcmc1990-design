@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Abdirahman 👋
 
-<!--
-**xcmc1990-design/xcmc1990-design** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software developer and third-year Computer Science student at Voronezh State University. I build web applications with Python, Django and JavaScript.
 
-Here are some ideas to get you started:
+## Featured project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Bakhaarka](https://github.com/xcmc1990-design/bakhaarka)**: an offline inventory and point-of-sale app for small shops, with stock tracking, receipts, sales reports and data backup.
+
+## Tech stack
+
+- **Backend:** Python, Django
+- **Frontend:** JavaScript, HTML, CSS
+- **Also use:** Java, C, Git, Linux
+
+## Currently
+
+- Studying frontend development at Yandex Practicum
+- Building a dental clinic management system
