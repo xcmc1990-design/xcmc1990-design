@@ -1,17 +1,19 @@
 # Hi, I'm Abdifatah 👋
 
-I'm a software developer. I build web applications with Python, Django and JavaScript.
+I'm a software developer. I build applications with Python, Django, Java and JavaScript.
 
 ## Featured projects
 
 - **[Bakhaarka](https://github.com/xcmc1990-design/bakhaarka)**: an offline inventory and point-of-sale app for small shops, with stock tracking, receipts, sales reports and data backup.
 - **[TeamFinder](https://github.com/xcmc1990-design/team-finder)**: a Django web app where developers publish project ideas, find teammates and join each other's projects.
+- **[School Management System](https://github.com/xcmc1990-design/school-management-system)**: a Java console app for managing students, courses and marks, with layered architecture and automated tests.
 
 ## Tech stack
 
-- **Backend:** Python, Django
+- **Backend:** Python, Django, Java
 - **Frontend:** JavaScript, HTML, CSS
-- **Also use:** Java, C, Git, Linux
+- **Testing:** JUnit 5, Django tests, GitHub Actions
+- **Also use:** C, Git, Linux
 
 ## Currently
 
